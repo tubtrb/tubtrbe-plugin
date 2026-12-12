@@ -4,6 +4,7 @@
 - [plugin-finder](src/plugin/tubtrbe-plugin/skills/plugin-finder/SKILL.md)
 - [license-review](src/plugin/tubtrbe-plugin/skills/license-review/SKILL.md)
 - [plugin-chain](src/plugin/tubtrbe-plugin/skills/plugin-chain/SKILL.md)
+- [visual-communication](src/plugin/tubtrbe-plugin/skills/visual-communication/SKILL.md)
 
 # 편입 스킬
 
@@ -12,6 +13,7 @@
 - `$pstack:principle-encode-lessons-in-structure`
 - `$pstack:principle-subtract-before-you-add`
 - `$critiquing-visual-design:critiquing-visual-design`
+- `$draw-diagram:draw-diagram`
 <!-- portfolio:end -->
 
 # 작업별 스킬

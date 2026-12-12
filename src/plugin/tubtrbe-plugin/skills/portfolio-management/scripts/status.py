@@ -99,6 +99,10 @@ def inspect(provider, records, installed=None):
             path = installed / "skills" / slug / "SKILL.md"
             if not path.is_file() or digest(path) != skill["sha256"]:
                 problem = "지침 누락 또는 변경"
+            elif any(not (path.parent / ref).resolve().is_relative_to(path.parent.resolve())
+                     or not (path.parent / ref).is_file() or digest(path.parent / ref) != expected
+                     for ref, expected in skill.get("references", {}).items()):
+                problem = "참고자료 누락 또는 변경"
         if problem and installed is not None and state != "제외":
             state = "재검토"
         yield key, state, problem or "파일 일치", state == "편입" and not problem

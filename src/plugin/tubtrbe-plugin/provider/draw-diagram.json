@@ -1,0 +1,30 @@
+{
+  "name": "draw-diagram",
+  "source": "https://github.com/alexpov/claude-skill-draw-diagram/tree/7c879d2957f52fcdab7717e3b6a8e9e7e7d6710b",
+  "version": "7c879d2957f52fcdab7717e3b6a8e9e7e7d6710b",
+  "license": "MIT",
+  "manifest": "e681703ceafc1b422fb7ba1218b53fc5f8518d6f8ef19684b8bf85be69ee0f85",
+  "skills": {
+    "draw-diagram": {
+      "sha256": "b22c068d76c5b3282b2b8db520d5d6c2c99fd8b6b0a40891037c33a6578fd481",
+      "explicit": false,
+      "references": {
+        "references/drawio-format.md": "dac4761005add0f7fb59d841d7fb668edd3265da787e528529616b7691a46f55",
+        "references/examples/aws-web-app.drawio": "f55d29c3f0194e5b9c5b7d5d09dabf300bd4a297418329c160e5d22d74dfdb2d",
+        "references/examples/microservices-architecture.drawio": "53fb771c52525c66378a8ff519d34fdf4b5831684b9e8c823825218c4989c025",
+        "references/excalidraw-format.md": "fadaab84e2655870105ab2ba9765568f5bdb6e91dd297d6db21614d750a4cd94"
+      }
+    }
+  },
+  "license_review": {
+    "decision": "approved",
+    "scope": "local-instructions",
+    "terms": "LICENSE",
+    "obligations": "MIT 고지 보존. 지침과 형식 참고자료만 로컬에서 읽는다. 외부 스크립트 실행 및 재배포 제외.",
+    "files": {
+      "LICENSE": "a61afd19a9dbd794b374610087f1a3baa76832e36df97f9a5028204874dce114",
+      "plugin.json": "e681703ceafc1b422fb7ba1218b53fc5f8518d6f8ef19684b8bf85be69ee0f85",
+      "README.md": "67081bb90f8f46823529c583ea51010882aed79c40176eda118e015ffd17ece7"
+    }
+  }
+}

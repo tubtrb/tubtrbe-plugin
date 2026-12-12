@@ -1,6 +1,6 @@
 {
   "name": "tubtrbe-plugin",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "개발 철학에 맞는 외부 스킬을 비교하고 편입 이력과 설치본을 확인해 작업에 연결합니다.",
   "interface": {
     "displayName": "tubtrbe-plugin"

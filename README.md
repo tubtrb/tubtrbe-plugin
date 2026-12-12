@@ -12,6 +12,7 @@
 
 | 하고 싶은 일 | 열어볼 곳 |
 | --- | --- |
+| 대화 속 흐름·분기·의존 관계 설명 | [visual-communication](src/plugin/tubtrbe-plugin/skills/visual-communication/SKILL.md) |
 | 외부 스킬 사용 전 라이선스와 변경 확인 | [license-review](src/plugin/tubtrbe-plugin/skills/license-review/SKILL.md) |
 | 필요한 외부 기능 찾기 | [plugin-finder](src/plugin/tubtrbe-plugin/skills/plugin-finder/SKILL.md) |
 | 대화 맥락과 개발 언어로 자동 선택 | [language-router](src/plugin/tubtrbe-plugin/skills/language-router/SKILL.md) |
@@ -35,6 +36,7 @@
 
 아래 명령은 특정 기능을 직접 지정할 때만 필요합니다.
 
+- `$tubtrbe-plugin:visual-communication 두 선택이 어디에서 다시 합쳐지는지 설명해 줘.` → 필요하면 대화에 PNG와 편집 원본을 표시합니다. 일반 질문에도 자동 적용됩니다.
 - `$tubtrbe-plugin:license-review 이 플러그인을 게임에 포함해도 되는지 확인해 줘.` → 로컬 사용과 배포 범위를 구분합니다.
 - `$tubtrbe-plugin:plugin-finder 사용자 행동을 모의 평가할 도구를 찾아 줘.` → [조사 사례](src/plugin/tubtrbe-plugin/skills/plugin-finder/references/user-evaluation.md)처럼 적용 범위와 한계를 대조합니다.
 - `$tubtrbe-plugin:language-router 이번엔 C# 저장 부분에서 또 오류가 나.` → 원인 추적과 대상 프로젝트에 맞는 검증을 연결합니다.

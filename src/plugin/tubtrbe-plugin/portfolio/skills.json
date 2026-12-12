@@ -316,5 +316,32 @@
         "reason": "웹 화면의 위계·여백·줄바꿈 검토에 한정. 사람의 선호도와 접근성 인증은 범위 밖"
       }
     ]
+  },
+  "draw-diagram:draw-diagram": {
+    "history": [
+      {
+        "state": "시험",
+        "date": "2026-12-12",
+        "reason": "동일한 두 갈래 보상 흐름을 도식화",
+        "version": "7c879d2957f52fcdab7717e3b6a8e9e7e7d6710b",
+        "manifest": "e681703ceafc1b422fb7ba1218b53fc5f8518d6f8ef19684b8bf85be69ee0f85",
+        "sha256": "b22c068d76c5b3282b2b8db520d5d6c2c99fd8b6b0a40891037c33a6578fd481",
+        "license_fingerprint": "dce75d9b3994f12cc9cf2723ce3d6ee299a8cfbf9fd1c05f1f8e6242f1483eae",
+        "baseline": "Mermaid 6개 연결과 D2 스케치 비교",
+        "observed": "편집 가능한 도형과 좌우 분기 제공. 렌더링 참조 수정 후 6개 연결 확인",
+        "evidence": "portfolio/evidence/2026-12-12-diagram.md",
+        "checks": {
+          "license": "MIT 원문 보존",
+          "data": "로컬 렌더, 외부 요청 차단",
+          "cost": "추가 서비스 비용 없음",
+          "originals": "예제 사본과 별도 결과 파일 사용",
+          "permissions": "공급자 스크립트 제외. 로컬 지침 및 참고자료 읽기"
+        }
+      },
+      {
+        "state": "편입",
+        "reason": "대화에 편집 가능한 분기 그림이 필요할 때 기본 작성 지침으로 사용"
+      }
+    ]
   }
 }

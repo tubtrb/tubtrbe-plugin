@@ -60,3 +60,27 @@ class LanguageRouter(unittest.TestCase):
         plan = api["resolve"]("visual-review", ["page.html"], Path(__file__).parent)
         self.assertIn("critiquing-visual-design", plan["blocked"])
         self.assertEqual(plan["skill"], "tubtrbe-plugin:plugin-finder")
+
+    def test_automatic_presentation(self):
+        for role in ("flow", "branch", "state", "dependency"):
+            plan = api["resolve"](role, [])
+            self.assertEqual(plan["presentation"], "diagram")
+            self.assertIn("name: visual-communication", plan["instructions"])
+        self.assertEqual(api["route"]("fact", [])["presentation"], "text")
+        self.assertEqual(api["route"]("comparison", [])["presentation"], "table")
+
+    def test_text_request_wins(self):
+        plan = api["resolve"]("branch", [], presentation="text")
+        self.assertEqual(plan["presentation"], "text")
+        self.assertNotIn("presentation_instructions", plan)
+        self.assertNotIn("name: visual-communication", plan["instructions"])
+
+    def test_keep_domain_role(self):
+        plan = api["resolve"]("review", ["app.py"], presentation="diagram")
+        self.assertEqual(plan["skill"], "tubtrbe-plugin:review-result")
+        self.assertIn("name: visual-communication", plan["presentation_instructions"])
+
+    def test_unverified_drawing_provider(self):
+        plan = api["resolve"]("draw", [], installed=Path(__file__).parent)
+        self.assertEqual(plan["blocked"], "draw-diagram:draw-diagram")
+        self.assertNotIn("references", plan)

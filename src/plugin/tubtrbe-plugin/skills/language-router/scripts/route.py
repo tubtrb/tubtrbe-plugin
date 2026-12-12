@@ -5,13 +5,18 @@ import runpy
 from pathlib import Path
 
 LOCAL = {
+    "diagram": "visual-communication",
     "license": "license-review",
     "discover": "plugin-finder", "user-evaluation": "plugin-finder",
     "review": "review-result", "structure": "project-map",
     "evaluate": "portfolio-management", "scope": "work-scope",
-    "conversation": "language-router",
+    "conversation": "language-router", "fact": "language-router",
+    "comparison": "review-result",
+    "flow": "visual-communication", "branch": "visual-communication",
+    "dependency": "visual-communication", "state": "visual-communication",
 }
 ROLES = {
+    "draw": "draw-diagram:draw-diagram",
     "visual-review": "critiquing-visual-design:critiquing-visual-design",
     "diagnose": "pstack:principle-fix-root-causes",
     "prevent": "pstack:principle-encode-lessons-in-structure",
@@ -28,7 +33,7 @@ LANGUAGES = {
 }
 
 
-def route(intent, paths):
+def route(intent, paths, presentation="auto"):
     plans = {}
     for path in paths:
         file = Path(path)
@@ -41,23 +46,37 @@ def route(intent, paths):
     if skill is None:
         skill = "tubtrbe-plugin:" + LOCAL.get(intent, "plugin-finder")
     plan = {"skill": skill, "checks": plans or {"공통": "대상과 프로젝트 검증 절차 확인"}}
+    if presentation == "auto":
+        presentation = {"diagram": "diagram", "flow": "diagram", "branch": "diagram",
+                        "dependency": "diagram", "state": "diagram", "comparison": "table",
+                        "fact": "text"}.get(intent, "decide")
+    if skill == "tubtrbe-plugin:visual-communication" and presentation != "diagram":
+        plan["skill"] = "tubtrbe-plugin:language-router"
+    plan["presentation"] = presentation
     if intent in ROLES:
         plan["fallback"] = fallback
     return plan
 
 
-def resolve(intent, paths, installed=None):
-    plan = route(intent, paths)
+def resolve(intent, paths, installed=None, presentation="auto"):
+    plan = route(intent, paths, presentation)
     skills = Path(__file__).resolve().parents[2]
+    if plan["presentation"] == "diagram" and plan["skill"] != "tubtrbe-plugin:visual-communication":
+        plan["presentation_instructions"] = (skills / "visual-communication/SKILL.md").read_text(encoding="utf-8")
     if intent in ROLES:
         provider, slug = plan["skill"].split(":")
         try:
+            if installed is None and intent == "draw":
+                info = json.loads((skills.parent / "provider/draw-diagram.json").read_text(encoding="utf-8"))
+                installed = Path.home() / ".local/share/tubtrbe/providers" / provider / info["version"]
             if installed is None and intent == "visual-review":
                 installed = Path.home() / ".local/share/tubtrbe/providers" / provider / "1.0.0"
             if installed is None:
                 raise SystemExit("설치 경로 미확인")
             select = runpy.run_path(str(skills / "plugin-chain/scripts/select_skill.py"))["select"]
             plan["instructions"] = select(provider, slug, installed)
+            if intent == "draw":
+                plan["references"] = str(installed / "skills" / slug / "references")
             return plan
         except (SystemExit, OSError, KeyError, ValueError) as error:
             plan["blocked"] = plan["skill"]
@@ -76,6 +95,7 @@ if __name__ == "__main__":
     parser.add_argument("paths", nargs="*")
     parser.add_argument("--resolve", action="store_true", help="Load selected instructions or finder")
     parser.add_argument("--installed", type=Path)
+    parser.add_argument("--presentation", choices=["auto", "diagram", "text", "table"], default="auto")
     args = parser.parse_args()
-    plan = resolve(args.intent, args.paths, args.installed) if args.resolve else route(args.intent, args.paths)
+    plan = resolve(args.intent, args.paths, args.installed, args.presentation) if args.resolve else route(args.intent, args.paths, args.presentation)
     print(json.dumps(plan, ensure_ascii=False))
