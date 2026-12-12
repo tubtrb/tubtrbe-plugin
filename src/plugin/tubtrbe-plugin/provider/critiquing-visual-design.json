@@ -1,0 +1,24 @@
+{
+  "name": "critiquing-visual-design",
+  "source": "https://github.com/Prasad-D-Ware/critiquing-visual-design/tree/cfe057f78d61ed1184e9cc92c8c94b87250ad892",
+  "version": "1.0.0",
+  "license": "MIT",
+  "manifest_path": ".claude-plugin/plugin.json",
+  "manifest": "c2a8e934ffa64c819e39a53b3112cd7da4d9255a2fb5916adc1009bf65ba9bef",
+  "skills": {
+    "critiquing-visual-design": {
+      "sha256": "08ab75eacc18a973134c0f5fbceb2f1dc18deab34bcfd3947ea7f7d58f995dcb",
+      "explicit": false
+    }
+  },
+  "license_review": {
+    "decision": "approved",
+    "scope": "local-instructions",
+    "terms": "LICENSE",
+    "obligations": "설치본의 MIT 저작권·허가 고지 유지. 지침만 로컬에서 읽으며 복제 배포와 부속 도구 실행은 별도 검토.",
+    "files": {
+      ".claude-plugin/plugin.json": "c2a8e934ffa64c819e39a53b3112cd7da4d9255a2fb5916adc1009bf65ba9bef",
+      "LICENSE": "8d887e797b74fe5fe4c7c4871c33cd528e6f1db6610bdf62944f5ab8ed79d286"
+    }
+  }
+}

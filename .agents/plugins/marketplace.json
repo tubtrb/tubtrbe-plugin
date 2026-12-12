@@ -1,0 +1,20 @@
+{
+  "name": "tubtrbe-local",
+  "interface": {
+    "displayName": "tubtrbe"
+  },
+  "plugins": [
+    {
+      "name": "tubtrbe-plugin",
+      "source": {
+        "source": "local",
+        "path": "./src/plugin/tubtrbe-plugin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

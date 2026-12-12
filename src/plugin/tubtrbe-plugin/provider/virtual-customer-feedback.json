@@ -1,0 +1,14 @@
+{
+  "name": "virtual-customer-feedback",
+  "source": "https://github.com/hapum0225/virtual-customer-feedback/tree/1928af3c5f20b98af8e9f789eb5287707e484e64",
+  "version": "1.2.2",
+  "license": "MIT (skill), CC BY 4.0 (persona pack)",
+  "manifest_path": ".claude-plugin/plugin.json",
+  "manifest": "0cc5b3d393ec8ba0307b3d49f53fb1c49c32ce0c9faaea77e22144b1bc7cbf2e",
+  "skills": {
+    "virtual-customer-feedback": {
+      "sha256": "743d2fe388fe39d9a118b48305189f5c04d2dfc44abc3970227b6f9b598da804",
+      "explicit": false
+    }
+  }
+}

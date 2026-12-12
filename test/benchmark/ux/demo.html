@@ -1,0 +1,41 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>소식 수신 설정 · 모아</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f6;color:#182736;font:16px/1.6 "Malgun Gothic",sans-serif}
+main{width:min(92%,510px);margin:8vh auto}header{display:flex;align-items:center;justify-content:space-between;color:#506477;font-size:13px}
+b{color:#126854;font-size:22px;letter-spacing:-1px}section{background:white;padding:clamp(18px,5vw,36px);border:1px solid #dbe4e7;border-radius:22px;margin-top:18px;box-shadow:0 12px 40px #17313e09}
+h1{font-size:24px;line-height:1.4;margin:0 0 12px;letter-spacing:-1px}p{font-size:15px;color:#506477;margin:0 0 22px}
+button,a{display:block;width:100%;padding:13px 16px;border:1px solid #dbe4e7;border-radius:12px;background:white;color:inherit;font:inherit;text-align:left;cursor:pointer;margin-top:10px;text-decoration:none}
+button:hover,a:hover{background:#f0f7f4}button:focus-visible,a:focus-visible{outline:3px solid #de892c}
+.primary,.primary:hover{background:#126854;color:white;text-align:center;font-weight:bold}
+small{display:block;color:#536779;margin:16px 0}#note{margin-top:12px;color:#126854}
+</style>
+<main><header><b>모아</b>개인 설정</header><section></section></main>
+<script>
+const v=new URLSearchParams(location.search).get('v')||'B', box=document.querySelector('section'), key='demo-'+v
+const off=()=>localStorage.getItem(key)==='off'
+function view(title,info,options){
+ box.innerHTML='<h1 tabindex="-1">'+title+'</h1><p>'+info+'</p>'
+ for(const [label,fn,primary] of options){
+   const button=document.createElement('button')
+   button.textContent=label
+   if(primary)button.className='primary'
+   button.onclick=fn||(()=>{document.querySelector('#note').textContent='설정 변경이 필요하지 않습니다.'})
+   box.append(button)
+ }
+ box.insertAdjacentHTML('beforeend','<div id="note" role="status"></div>')
+}
+function home(){
+ if(off()){
+   view(v==='C'?'주간 이메일을 껐습니다':'저장 완료',v==='C'?'다음 주부터 요약 메일이 오지 않습니다. 보안 알림은 계속 받습니다.':'설정이 변경되었습니다.',v==='C'?[['되돌리기',()=>{localStorage.removeItem(key);home()}]]:[])
+   box.dataset.saved='yes'
+ }else{
+   delete box.dataset.saved
+   const save=()=>{localStorage.setItem(key,'off');home()}
+   if(v==='A')view('내 계정','계정 설정을 관리합니다.',[['프로필'],['보안'],['환경 설정',()=>view('환경 설정','서비스 이용 방식을 선택하세요.',[['화면'],['언어'],['소식 수신',()=>view('주간 이메일','현재 매주 월요일에 받습니다.',[['수신 유지',home],['수신 중단',save]])],['이전',home]])]])
+   else view('주간 이메일','매주 월요일에 활동 요약을 받고 있습니다.',[['주간 이메일 끄기',save,true],['프로필'],['보안']])
+ }
+}
+home()
+</script></html>

@@ -1,0 +1,57 @@
+{
+  "name": "pstack",
+  "source": "https://github.com/cursor/plugins/tree/main/pstack",
+  "version": "0.15.46",
+  "license": "MIT",
+  "manifest": "b79f27491466df886ebab43f5a9704828bf8a8c0ff6a15b90a6614c5d76ad032",
+  "skills": {
+    "principle-attack-the-premise": {
+      "sha256": "3f580e11bfdfc4a6433c4cf5e1775bc6d44a1c00bbac962d02af7d166ae5d899",
+      "explicit": true
+    },
+    "principle-fix-root-causes": {
+      "sha256": "aa0ef56463f803b54ac043c9d25c64fcf3940f939f902e711a9a446a8b0e68c8",
+      "explicit": true
+    },
+    "principle-prove-it-works": {
+      "sha256": "65229cdc0d1e2cdc7b698e6150ea20e60661a6e93ff83975f8fd5d8affdc56cd",
+      "explicit": true
+    },
+    "principle-encode-lessons-in-structure": {
+      "sha256": "7d15a5c25fb162482c4e6aa00beeb0ecc46294fe9f30751e079dbfe0b599328a",
+      "explicit": true
+    },
+    "principle-subtract-before-you-add": {
+      "sha256": "27b8b45972f79938b661c5ac1c7b99777510935ac85fb8e948ebc25a2b1e55e1",
+      "explicit": true
+    },
+    "principle-experience-first": {
+      "sha256": "e0ac62b729f0f15d541d4bd3a9b4403b6124d885dd1dd02a0aa4668404c41aad",
+      "explicit": true
+    },
+    "principle-build-the-lever": {
+      "sha256": "a4a3224d7e05b4dc2376a488715772ad837e7299aeeee8c63c86ac2718ab2cfa",
+      "explicit": true
+    },
+    "principle-never-block-on-the-human": {
+      "sha256": "9ef6d0f25519585c5fb894b7cc8c69641e761d657b175a567a80ce489c5db524",
+      "explicit": true
+    }
+  },
+  "license_review": {
+    "decision": "approved",
+    "scope": "local-instructions",
+    "terms": "LICENSE",
+    "obligations": "설치본의 MIT 저작권·허가 고지 유지. 지침만 로컬에서 읽으며 복제 배포와 부속 도구 실행은 별도 검토.",
+    "files": {
+      ".claude-plugin/plugin.json": "b79f27491466df886ebab43f5a9704828bf8a8c0ff6a15b90a6614c5d76ad032",
+      "docs/guide/README.md": "b0f46ea6aa1490f77333390ebc2a58b4544d904f65315f5c4ca7bd9fcada5a47",
+      "LICENSE": "0b179de8c206d95074651dc54810d1278cbe3c7edef85f6d3eb09c7bd2c2f02f",
+      "plugin.json": "b79f27491466df886ebab43f5a9704828bf8a8c0ff6a15b90a6614c5d76ad032",
+      "README.md": "9a033f6e3adf4a80cb3261648d609b8f607f6f220dffbc9c9d04a85711935801",
+      "skills/create-verification-skill/references/feature-map-example/README.md": "9f75fc7925f811327c9cbc3d4c152117381ea32517dc7acc1f63f6f0879b6f31",
+      "skills/poteto-mode/scripts/package.json": "6a12df5acad9b55649aae3bb16cd136aeab6c7f18c901b9c8ce54792f6638761",
+      "skills/statechart/scripts/package.json": "5ad9971babec9bcc323b9e2067bf3ddb020a6eeb4111f004661ab6ee3f18f38f"
+    }
+  }
+}

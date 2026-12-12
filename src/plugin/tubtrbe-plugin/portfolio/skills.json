@@ -1,0 +1,320 @@
+{
+  "pstack:principle-attack-the-premise": {
+    "history": [
+      {
+        "state": "후보",
+        "version": "0.15.46",
+        "reason": "설치본 이름과 호출 조건 대조 완료. 실제 과제 비교 전."
+      },
+      {
+        "state": "시험",
+        "reason": "추천 판정기의 오류 재현 및 설치본 대조",
+        "date": "2026-12-12",
+        "version": "0.15.46",
+        "manifest": "b79f27491466df886ebab43f5a9704828bf8a8c0ff6a15b90a6614c5d76ad032",
+        "sha256": "3f580e11bfdfc4a6433c4cf5e1775bc6d44a1c00bbac962d02af7d166ae5d899",
+        "evidence": "portfolio/evidence/2026-12-12.md",
+        "baseline": "이력 순서만 바꾼 두 시도는 실패했으나 직접 수정안은 두 해시 차이를 감지했다.",
+        "observed": "같은 버전의 두 변경으로 가정을 반증했다. 직접 수정안과 결과가 같았다.",
+        "checks": {
+          "license": "설치된 MIT 고지 확인, 지침 본문 재배포 없음",
+          "data": "로컬 임시 입력과 프로젝트 검사기만 사용, 외부 전송 없음",
+          "cost": "추가 유료 서비스 없음, 토큰 미측정",
+          "originals": "설치 캐시 보존, 별도 테스트 설치와 임시 입력 사용",
+          "permissions": "세션의 지침 직접 선택, 일반 사용자 권한, 외부 실행 파일 의존 없음"
+        }
+      },
+      {
+        "state": "후보",
+        "reason": "별도 반복 장애에서 추가 효용 확인 전까지 보류",
+        "date": "2026-12-12",
+        "version": "0.15.46",
+        "evidence": "portfolio/evidence/2026-12-12.md"
+      }
+    ]
+  },
+  "pstack:principle-fix-root-causes": {
+    "history": [
+      {
+        "state": "후보",
+        "version": "0.15.46",
+        "reason": "설치본 이름과 호출 조건 대조 완료. 실제 과제 비교 전."
+      },
+      {
+        "state": "시험",
+        "reason": "추천 판정기의 오류 재현 및 설치본 대조",
+        "date": "2026-12-12",
+        "version": "0.15.46",
+        "manifest": "b79f27491466df886ebab43f5a9704828bf8a8c0ff6a15b90a6614c5d76ad032",
+        "sha256": "aa0ef56463f803b54ac043c9d25c64fcf3940f939f902e711a9a446a8b0e68c8",
+        "evidence": "portfolio/evidence/2026-12-12.md",
+        "baseline": "직접 수정안은 패키지 밖에 실제 파일이 있으면 추천을 허용했다.",
+        "observed": "시험 기록 생성과 판정의 불일치를 추적하고 외부 근거 경로를 보류하도록 고쳤다.",
+        "checks": {
+          "license": "설치된 MIT 고지 확인, 지침 본문 재배포 없음",
+          "data": "로컬 임시 입력과 프로젝트 검사기만 사용, 외부 전송 없음",
+          "cost": "추가 유료 서비스 없음, 토큰 미측정",
+          "originals": "설치 캐시 보존, 별도 테스트 설치와 임시 입력 사용",
+          "permissions": "세션의 지침 직접 선택, 일반 사용자 권한, 외부 실행 파일 의존 없음"
+        },
+        "license_fingerprint": "f68231330ae3bd0fed5d35d97a672fe1108ef4865d0e0ca4c36af981a5d14d62"
+      },
+      {
+        "state": "편입",
+        "reason": "기록 생성부터 판정까지 여러 계층의 원인을 추적하는 작업에 편입",
+        "date": "2026-12-12",
+        "version": "0.15.46",
+        "manifest": "b79f27491466df886ebab43f5a9704828bf8a8c0ff6a15b90a6614c5d76ad032",
+        "sha256": "aa0ef56463f803b54ac043c9d25c64fcf3940f939f902e711a9a446a8b0e68c8",
+        "evidence": "portfolio/evidence/2026-12-12.md",
+        "baseline": "직접 수정안은 패키지 밖에 실제 파일이 있으면 추천을 허용했다.",
+        "observed": "시험 기록 생성과 판정의 불일치를 추적하고 외부 근거 경로를 보류하도록 고쳤다.",
+        "checks": {
+          "license": "설치된 MIT 고지 확인, 지침 본문 재배포 없음",
+          "data": "로컬 임시 입력과 프로젝트 검사기만 사용, 외부 전송 없음",
+          "cost": "추가 유료 서비스 없음, 토큰 미측정",
+          "originals": "설치 캐시 보존, 별도 테스트 설치와 임시 입력 사용",
+          "permissions": "세션의 지침 직접 선택, 일반 사용자 권한, 외부 실행 파일 의존 없음"
+        }
+      }
+    ]
+  },
+  "pstack:principle-prove-it-works": {
+    "history": [
+      {
+        "state": "후보",
+        "version": "0.15.46",
+        "reason": "설치본 이름과 호출 조건 대조 완료. 실제 과제 비교 전."
+      },
+      {
+        "state": "시험",
+        "reason": "추천 판정기의 오류 재현 및 설치본 대조",
+        "date": "2026-12-12",
+        "version": "0.15.46",
+        "manifest": "b79f27491466df886ebab43f5a9704828bf8a8c0ff6a15b90a6614c5d76ad032",
+        "sha256": "65229cdc0d1e2cdc7b698e6150ea20e60661a6e93ff83975f8fd5d8affdc56cd",
+        "evidence": "portfolio/evidence/2026-12-12.md",
+        "baseline": "기존 설치 파일 대조와 직접 수정안도 저장소 전용 경로 문제를 확인할 수 있었다.",
+        "observed": "실제 설치본에서 누락을 확인하고 검사 과정을 로컬에 남겼다.",
+        "checks": {
+          "license": "설치된 MIT 고지 확인, 지침 본문 재배포 없음",
+          "data": "로컬 임시 입력과 프로젝트 검사기만 사용, 외부 전송 없음",
+          "cost": "추가 유료 서비스 없음, 토큰 미측정",
+          "originals": "설치 캐시 보존, 별도 테스트 설치와 임시 입력 사용",
+          "permissions": "세션의 지침 직접 선택, 일반 사용자 권한, 외부 실행 파일 의존 없음"
+        }
+      },
+      {
+        "state": "후보",
+        "reason": "기존 직접 검증과 역할이 겹쳐 신규 편입 보류",
+        "date": "2026-12-12",
+        "version": "0.15.46",
+        "evidence": "portfolio/evidence/2026-12-12.md"
+      }
+    ]
+  },
+  "pstack:principle-encode-lessons-in-structure": {
+    "history": [
+      {
+        "state": "후보",
+        "version": "0.15.46",
+        "reason": "설치본 이름과 호출 조건 대조 완료. 실제 과제 비교 전."
+      },
+      {
+        "state": "시험",
+        "date": "2026-12-12",
+        "reason": "시험 기록과 편입 판정 관리 개선",
+        "version": "0.15.46",
+        "manifest": "b79f27491466df886ebab43f5a9704828bf8a8c0ff6a15b90a6614c5d76ad032",
+        "sha256": "7d15a5c25fb162482c4e6aa00beeb0ecc46294fe9f30751e079dbfe0b599328a",
+        "evidence": "portfolio/evidence/2026-12-12-round2.md",
+        "baseline": "직접 수정안도 과거 시험과 보류 후보의 근거 누락을 놓쳤다.",
+        "observed": "기록에 명시한 모든 근거를 검사해 두 누락을 감지했다.",
+        "checks": {
+          "license": "설치본 MIT 고지 확인, 본문 복제 없음",
+          "data": "로컬 검사, 별도 외부 전송 없음",
+          "cost": "추가 유료 서비스 사용 없음",
+          "originals": "첫 편입 기록 보존, 사본과 별도 설치 환경 사용",
+          "permissions": "세션 제공 지침을 읽고 사용자 권한으로 로컬 검사"
+        },
+        "license_fingerprint": "f68231330ae3bd0fed5d35d97a672fe1108ef4865d0e0ca4c36af981a5d14d62"
+      },
+      {
+        "state": "편입",
+        "date": "2026-12-12",
+        "reason": "반복되는 누락을 재발 방지 검사로 전환할 때 추천"
+      }
+    ]
+  },
+  "pstack:principle-subtract-before-you-add": {
+    "history": [
+      {
+        "state": "후보",
+        "version": "0.15.46",
+        "reason": "설치본 이름과 호출 조건 대조 완료. 실제 과제 비교 전."
+      },
+      {
+        "state": "시험",
+        "date": "2026-12-12",
+        "reason": "시험 기록과 편입 판정 관리 개선",
+        "version": "0.15.46",
+        "manifest": "b79f27491466df886ebab43f5a9704828bf8a8c0ff6a15b90a6614c5d76ad032",
+        "sha256": "27b8b45972f79938b661c5ac1c7b99777510935ac85fb8e948ebc25a2b1e55e1",
+        "evidence": "portfolio/evidence/2026-12-12-round2.md",
+        "baseline": "평가 자료를 두 번 저장하고 대조해야 했다.",
+        "observed": "새 결정의 중복 필드 7개를 없애고 기존 기록과 충돌 검사를 유지했다.",
+        "checks": {
+          "license": "설치본 MIT 고지 확인, 본문 복제 없음",
+          "data": "로컬 검사, 별도 외부 전송 없음",
+          "cost": "추가 유료 서비스 사용 없음",
+          "originals": "첫 편입 기록 보존, 사본과 별도 설치 환경 사용",
+          "permissions": "세션 제공 지침을 읽고 사용자 권한으로 로컬 검사"
+        },
+        "license_fingerprint": "f68231330ae3bd0fed5d35d97a672fe1108ef4865d0e0ca4c36af981a5d14d62"
+      },
+      {
+        "state": "편입",
+        "date": "2026-12-12",
+        "reason": "중복 저장과 이중 관리가 확인된 구조 변경에 추천"
+      }
+    ]
+  },
+  "pstack:principle-experience-first": {
+    "history": [
+      {
+        "state": "후보",
+        "version": "0.15.46",
+        "reason": "설치본 이름과 호출 조건 대조 완료. 실제 과제 비교 전."
+      },
+      {
+        "state": "시험",
+        "date": "2026-12-12",
+        "reason": "시험 기록과 편입 판정 관리 개선",
+        "version": "0.15.46",
+        "manifest": "b79f27491466df886ebab43f5a9704828bf8a8c0ff6a15b90a6614c5d76ad032",
+        "sha256": "e0ac62b729f0f15d541d4bd3a9b4403b6124d885dd1dd02a0aa4668404c41aad",
+        "evidence": "portfolio/evidence/2026-12-12-round2.md",
+        "baseline": "직접 수정안은 여섯 경우 모두 같은 안내를 표시했다.",
+        "observed": "원인별로 여섯 조치를 구분했다. 사용자 복구 시간은 미측정이다.",
+        "checks": {
+          "license": "설치본 MIT 고지 확인, 본문 복제 없음",
+          "data": "로컬 검사, 별도 외부 전송 없음",
+          "cost": "추가 유료 서비스 사용 없음",
+          "originals": "첫 편입 기록 보존, 사본과 별도 설치 환경 사용",
+          "permissions": "세션 제공 지침을 읽고 사용자 권한으로 로컬 검사"
+        }
+      },
+      {
+        "state": "후보",
+        "date": "2026-12-12",
+        "reason": "실제 사용자 과제로 자체 검토 대비 효과를 재확인할 때까지 보류"
+      },
+      {
+        "state": "시험",
+        "reason": "한국어 웹 시뮬레이션과 복구 동작 비교",
+        "date": "2026-12-12",
+        "version": "0.15.46",
+        "manifest": "b79f27491466df886ebab43f5a9704828bf8a8c0ff6a15b90a6614c5d76ad032",
+        "sha256": "e0ac62b729f0f15d541d4bd3a9b4403b6124d885dd1dd02a0aa4668404c41aad",
+        "evidence": "portfolio/evidence/2026-12-12-ux.md",
+        "baseline": "B는 일반 저장 문구, 힌트 사용 시 성공 20/20, 복구 불가",
+        "observed": "C는 힌트 사용 시 성공 20/20, 두 화면 폭에서 복구 가능. 사용자 이해도 미측정",
+        "checks": {
+          "license": "설치본 및 외부 도구 MIT 고지 확인",
+          "data": "개인 자료 미사용, 가상 루프백 페이지",
+          "cost": "휴리스틱, 유료 API 미사용",
+          "originals": "별도 도구 복제본, 기존 기록 유지",
+          "permissions": "로컬 Chromium, 분석 내보내기 끔"
+        }
+      },
+      {
+        "state": "후보",
+        "date": "2026-12-12",
+        "reason": "복구 기능 개선 확인. 실제 사용자 이해도와 독립적 추가 효과는 미확인"
+      }
+    ]
+  },
+  "pstack:principle-build-the-lever": {
+    "history": [
+      {
+        "state": "후보",
+        "version": "0.15.46",
+        "reason": "설치본 이름과 호출 조건 대조 완료. 실제 과제 비교 전."
+      }
+    ]
+  },
+  "pstack:principle-never-block-on-the-human": {
+    "history": [
+      {
+        "state": "후보",
+        "version": "0.15.46",
+        "reason": "설치본 이름과 호출 조건 대조 완료. 실제 과제 비교 전."
+      }
+    ]
+  },
+  "virtual-customer-feedback:virtual-customer-feedback": {
+    "history": [
+      {
+        "state": "후보",
+        "date": "2026-12-12",
+        "reason": "공개 저장소 탐색"
+      },
+      {
+        "state": "시험",
+        "date": "2026-12-12",
+        "reason": "모아 원본 A/B/C를 Chromium으로 렌더링해 검토",
+        "version": "1.2.2",
+        "manifest": "0cc5b3d393ec8ba0307b3d49f53fb1c49c32ce0c9faaea77e22144b1bc7cbf2e",
+        "sha256": "743d2fe388fe39d9a118b48305189f5c04d2dfc44abc3970227b6f9b598da804",
+        "evidence": "portfolio/evidence/2026-12-12-screen.md",
+        "baseline": "기존 채점기는 한국어 6개에서 키워드를 추출하지 못했고 버튼 순서를 바꾸면 모두 선택이 바뀌었다.",
+        "observed": "M4 절차를 응용한 검토에서 유지와 중단 및 보안 알림의 범위를 구분했다. 독립적 한국어 행동 평가는 미검증이다.",
+        "checks": {
+          "license": "MIT (skill), CC BY 4.0 (persona pack)",
+          "data": "가상 화면만 로컬에서 사용. 후보 서비스에 전송 없음",
+          "cost": "별도 API 호출 없음",
+          "originals": "원본 HTML 해시 보존, 임시 브라우저 스타일만 사용",
+          "permissions": "외부 설치 스크립트 미실행. 고정된 지침과 로컬 Playwright 사용"
+        }
+      },
+      {
+        "state": "후보",
+        "date": "2026-12-12",
+        "reason": "모의 반응과 실제 행동의 일치도, 전체 호출 절차 및 카드 관리 조건 확인 전까지 보류"
+      }
+    ]
+  },
+  "critiquing-visual-design:critiquing-visual-design": {
+    "history": [
+      {
+        "state": "후보",
+        "date": "2026-12-12",
+        "reason": "공개 저장소 탐색"
+      },
+      {
+        "state": "시험",
+        "date": "2026-12-12",
+        "reason": "모아 원본 A/B/C를 Chromium으로 렌더링해 검토",
+        "version": "1.0.0",
+        "manifest": "c2a8e934ffa64c819e39a53b3112cd7da4d9255a2fb5916adc1009bf65ba9bef",
+        "sha256": "08ab75eacc18a973134c0f5fbceb2f1dc18deab34bcfd3947ea7f7d58f995dcb",
+        "evidence": "portfolio/evidence/2026-12-12-screen.md",
+        "baseline": "기존 2개 폭 기능 검사는 저장과 복구를 확인했지만 줄바꿈은 검사하지 않았다.",
+        "observed": "실제 화면을 검토하고 320px 단어 분리와 1280px의 짧은 끝줄을 임시 시안에서 개선했다.",
+        "checks": {
+          "license": "MIT",
+          "data": "가상 화면만 로컬에서 사용. 후보 서비스에 전송 없음",
+          "cost": "별도 API 호출 없음",
+          "originals": "원본 HTML 해시 보존, 임시 브라우저 스타일만 사용",
+          "permissions": "외부 설치 스크립트 미실행. 고정된 지침과 로컬 Playwright 사용"
+        },
+        "license_fingerprint": "b7629fd2a2594908bfc4fe63dc3975d3af93a7305581677114dc62a66882190d"
+      },
+      {
+        "state": "편입",
+        "date": "2026-12-12",
+        "reason": "웹 화면의 위계·여백·줄바꿈 검토에 한정. 사람의 선호도와 접근성 인증은 범위 밖"
+      }
+    ]
+  }
+}

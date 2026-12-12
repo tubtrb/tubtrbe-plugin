@@ -1,0 +1,50 @@
+[
+  {
+    "variant": "A",
+    "width": 390,
+    "clicks": 3,
+    "saved": true,
+    "confirmation": false,
+    "restored": false
+  },
+  {
+    "variant": "B",
+    "width": 390,
+    "clicks": 1,
+    "saved": true,
+    "confirmation": false,
+    "restored": false
+  },
+  {
+    "variant": "C",
+    "width": 390,
+    "clicks": 1,
+    "saved": true,
+    "confirmation": true,
+    "restored": true
+  },
+  {
+    "variant": "A",
+    "width": 1280,
+    "clicks": 3,
+    "saved": true,
+    "confirmation": false,
+    "restored": false
+  },
+  {
+    "variant": "B",
+    "width": 1280,
+    "clicks": 1,
+    "saved": true,
+    "confirmation": false,
+    "restored": false
+  },
+  {
+    "variant": "C",
+    "width": 1280,
+    "clicks": 1,
+    "saved": true,
+    "confirmation": true,
+    "restored": true
+  }
+]
