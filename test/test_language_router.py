@@ -84,3 +84,8 @@ class LanguageRouter(unittest.TestCase):
         plan = api["resolve"]("draw", [], installed=Path(__file__).parent)
         self.assertEqual(plan["blocked"], "draw-diagram:draw-diagram")
         self.assertNotIn("references", plan)
+
+    def test_unverified_game_ui_provider(self):
+        plan = api["resolve"]("game-ui", ["Counter.cs"], installed=Path(__file__).parent)
+        self.assertEqual(plan["blocked"], "game-ui-ux:game-ui-ux")
+        self.assertNotIn("references", plan)

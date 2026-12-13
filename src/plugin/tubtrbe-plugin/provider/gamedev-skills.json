@@ -1,0 +1,27 @@
+{
+  "name": "gamedev-skills",
+  "version": "38c4a0267b7fc7e454a53186992ba30d209f04ac",
+  "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/38c4a0267b7fc7e454a53186992ba30d209f04ac",
+  "license": "Apache-2.0",
+  "manifest": "441baee6daa7c81e0f6d774836861627dc5d8056d88feb48c8a493851d41995e",
+  "skills": {
+    "game-feel": {
+      "explicit": false,
+      "sha256": "9ac4db61bcf93f9e81bde375c0f825bd7422c44c81a50fbfcad84b5c58b229f9",
+      "references": {
+        "references/feedback-recipes.md": "a9e68272cc06b5aec16ff6057123d689ec6ea4755d8c4dbd1cf75e3ed4d01e4f"
+      }
+    }
+  },
+  "license_review": {
+    "decision": "approved",
+    "scope": "local-instructions",
+    "terms": "LICENSE",
+    "obligations": "Apache-2.0 LICENSE와 NOTICE 원문 보존. 로컬 읽기 전용. 별도 생성한 연결용 plugin.json 사용.",
+    "files": {
+      "LICENSE": "7b6e4f65e5e1d0918447c4b5a371f01b49432098fee25a9ed0832c646e74cd90",
+      "NOTICE": "18ffe13bb86fbd1f9ec3a4e0987cccc34fdc129b8dc88e2e06c125aad8ac982f",
+      "plugin.json": "441baee6daa7c81e0f6d774836861627dc5d8056d88feb48c8a493851d41995e"
+    }
+  }
+}

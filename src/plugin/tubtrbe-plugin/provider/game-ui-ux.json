@@ -1,0 +1,24 @@
+{
+  "name": "game-ui-ux",
+  "version": "1.0.0",
+  "source": "https://github.com/parodyband/game-ui-ux/tree/f36ba36201ff210b365e4e8e8b0f184dae76f551",
+  "license": "MIT",
+  "manifest_path": ".claude-plugin/plugin.json",
+  "manifest": "30e02268b9c7b3bf4cf7ab15c96ca5a516dc059364102541c43a732792e5a756",
+  "skills": {
+    "game-ui-ux": {
+      "sha256": "8e5ef4cd079ecb330fc0a8ac733250b807b09faaac2f276f842e67432b491142",
+      "explicit": false
+    }
+  },
+  "license_review": {
+    "decision": "approved",
+    "scope": "local-instructions",
+    "terms": "LICENSE",
+    "obligations": "MIT 저작권 및 허가 문구 유지. 로컬 지침만 읽고 외부 설치 스크립트와 재배포는 제외한다.",
+    "files": {
+      ".claude-plugin/plugin.json": "30e02268b9c7b3bf4cf7ab15c96ca5a516dc059364102541c43a732792e5a756",
+      "LICENSE": "75609f453d3eb43591e91375c4d684b997e9e9cc633b88c6319a45c8bbfe27f3"
+    }
+  }
+}

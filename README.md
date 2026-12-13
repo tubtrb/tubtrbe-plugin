@@ -6,6 +6,8 @@
 
 새 세션에서는 [AGENTS.md](AGENTS.md)의 기본 스킬이 요청 맥락에 맞는 편입 스킬을 골라 로컬 지침을 읽고 적용합니다. 사용자는 “왜 저장이 안 되지?” 또는 “같은 실수가 다시 안 생기게 해 줘”처럼 목적만 설명하면 됩니다. 편입·보류·제외 후 `python test/check.py --sync-agents`로 목록을 갱신합니다. 연결된 프로젝트도 갱신하려면 같은 명령에 `--project <프로젝트 경로>`를 추가합니다. 일반 검사는 불일치를 보고하고 파일을 변경하지 않습니다. 호스트의 명시적 호출 제한은 유지합니다.
 
+첫 요청과 후속 요청은 모두 Karpathy Guidelines로 요구와 가정을 구분한 뒤 담당 스킬을 적용합니다. 연결된 프로젝트에서 별도 호출은 필요 없습니다. [고정한 공급자 버전](src/plugin/tubtrbe-plugin/provider/andrej-karpathy-skills.json)의 원본 저장소는 사용자 홈 아래 `.local/share/tubtrbe/providers/andrej-karpathy-skills/1.0.0`에 둡니다. 설치본 검사가 실패하면 외부 지침만 보류하며 기존 작업은 계속합니다.
+
 모든 요청은 언어 라우터가 담당 스킬을 결정합니다. 적합한 스킬이 없거나 연결이 보류되면 플러그인 탐색으로 이어집니다. 탐색 후보는 별도 검증 후 편입합니다.
 
 ## 어디를 보면 되나요?
@@ -20,6 +22,7 @@
 | 저장소 구조와 문서가 이해하기 쉬운지 점검 | [skills/project-map](src/plugin/tubtrbe-plugin/skills/project-map/SKILL.md) |
 | 변경 결과와 남은 판단을 확인 | [skills/review-result](src/plugin/tubtrbe-plugin/skills/review-result/SKILL.md) |
 | 후보 비교와 편입·교체 결정 | [portfolio-management](src/plugin/tubtrbe-plugin/skills/portfolio-management/SKILL.md) |
+| 게임 조작과 보상 피드백 | [game-ui 비교 기록](src/plugin/tubtrbe-plugin/portfolio/evidence/2026-12-13-game-ui.md) |
 | 외부 스킬을 골라 결과 이어받기 | [skills/plugin-chain](src/plugin/tubtrbe-plugin/skills/plugin-chain/SKILL.md) |
 | 이름과 버전 확인 | [.codex-plugin/plugin.json](src/plugin/tubtrbe-plugin/.codex-plugin/plugin.json) |
 | 문서 연결과 스킬 구성 검사 | [test/check.py](test/check.py) |

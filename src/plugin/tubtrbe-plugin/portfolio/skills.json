@@ -343,5 +343,89 @@
         "reason": "대화에 편집 가능한 분기 그림이 필요할 때 기본 작성 지침으로 사용"
       }
     ]
+  },
+  "game-ui-ux:game-ui-ux": {
+    "history": [
+      {
+        "state": "시험",
+        "date": "2026-12-13",
+        "reason": "게임 선택과 실시간 조작 비교",
+        "version": "1.0.0",
+        "sha256": "8e5ef4cd079ecb330fc0a8ac733250b807b09faaac2f276f842e67432b491142",
+        "manifest": "30e02268b9c7b3bf4cf7ab15c96ca5a516dc059364102541c43a732792e5a756",
+        "license_fingerprint": "4901cbccac0d9ca8ef5f51b6e3cec8c52d48decc67667332c5e551f4e5e69a94",
+        "baseline": "기존 지시문과 고정 보상 표시",
+        "observed": "주문 예상치와 결과 대조, 대상 갱신, 취소와 네 결말 확인",
+        "evidence": "portfolio/evidence/2026-12-13-game-ui.md",
+        "checks": {
+          "license": "MIT 원문 보존",
+          "data": "로컬 게임 및 화면만 사용",
+          "cost": "추가 유료 서비스 없음",
+          "originals": "기존판과 별개 빌드",
+          "permissions": "공급자 실행 파일 없이 지침 읽기만 허용"
+        }
+      },
+      {
+        "state": "편입",
+        "date": "2026-12-13",
+        "reason": "게임 UI 입력과 상태, 보상 예측 검토에 한정"
+      }
+    ]
+  },
+  "gamedev-skills:game-feel": {
+    "history": [
+      {
+        "state": "시험",
+        "date": "2026-12-13",
+        "reason": "요리 동작 피드백",
+        "version": "38c4a0267b7fc7e454a53186992ba30d209f04ac",
+        "sha256": "9ac4db61bcf93f9e81bde375c0f825bd7422c44c81a50fbfcad84b5c58b229f9",
+        "manifest": "441baee6daa7c81e0f6d774836861627dc5d8056d88feb48c8a493851d41995e",
+        "license_fingerprint": "0c75be95ab4c8e53b97c364271299eabb5128b549e750e099d76274f45a8c17a",
+        "baseline": "동일 리듬과 일반 클릭음",
+        "observed": "나무 타음, 성공음과 재료 반동을 분리하고 판정 결과를 유지",
+        "evidence": "portfolio/evidence/2026-12-13-chef.md",
+        "checks": {
+          "license": "Apache-2.0 및 NOTICE 보존",
+          "data": "로컬 전용",
+          "cost": "추가 과금 없음",
+          "originals": "분리 빌드",
+          "permissions": "지침 읽기"
+        }
+      },
+      {
+        "state": "편입",
+        "date": "2026-12-13",
+        "reason": "게임 입력에 따른 시청각 피드백 설계 한정"
+      }
+    ]
+  },
+  "andrej-karpathy-skills:karpathy-guidelines": {
+    "history": [
+      {
+        "state": "시험",
+        "date": "2026-12-13",
+        "reason": "사용자 요구와 제작 가정 구분",
+        "version": "1.0.0",
+        "sha256": "e2553e9b66299fbca399804d6c44dfa44b2384b979ca5bf8b933b4916bb3141b",
+        "manifest": "9c5d7ac9916a5e7278dfcdbf1321660eaf4709e87288ea716d8c20c41444228d",
+        "license_fingerprint": "dc5c3a4c45c625e85a9e0628f8fc7d072859439de58aedd56c62f4aace404599",
+        "baseline": "요청에 없던 악기 조건을 추가함",
+        "observed": "표현 가설을 분리하고 두 난이도 입력 배열 및 전환 시점 유지 확인",
+        "evidence": "portfolio/evidence/2026-12-13-intent.md",
+        "checks": {
+          "license": "MIT 명시 원본 로컬 열람만 허용",
+          "data": "대화 및 작업물 외부 전달 없음",
+          "cost": "추가 비용 없음",
+          "originals": "원본 해시 유지, 별도 비교본",
+          "permissions": "지침 읽기만 허용"
+        }
+      },
+      {
+        "state": "편입",
+        "date": "2026-12-13",
+        "reason": "사용자 요청에 따라 모든 세션에서 과도한 의도 해석 방지에 한정"
+      }
+    ]
   }
 }

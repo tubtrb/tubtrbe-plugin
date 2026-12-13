@@ -14,6 +14,9 @@
 - `$pstack:principle-subtract-before-you-add`
 - `$critiquing-visual-design:critiquing-visual-design`
 - `$draw-diagram:draw-diagram`
+- `$game-ui-ux:game-ui-ux`
+- `$gamedev-skills:game-feel`
+- `$andrej-karpathy-skills:karpathy-guidelines`
 <!-- portfolio:end -->
 
 # 작업별 스킬

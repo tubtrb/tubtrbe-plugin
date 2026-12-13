@@ -1,0 +1,25 @@
+{
+  "name": "andrej-karpathy-skills",
+  "version": "1.0.0",
+  "source": "https://github.com/forrestchang/andrej-karpathy-skills/tree/2c606141936f1eeef17fa3043a72095b4765b9c2",
+  "license": "MIT",
+  "manifest_path": ".claude-plugin/plugin.json",
+  "manifest": "9c5d7ac9916a5e7278dfcdbf1321660eaf4709e87288ea716d8c20c41444228d",
+  "skills": {
+    "karpathy-guidelines": {
+      "sha256": "e2553e9b66299fbca399804d6c44dfa44b2384b979ca5bf8b933b4916bb3141b",
+      "explicit": false
+    }
+  },
+  "license_review": {
+    "decision": "approved",
+    "scope": "local-instructions",
+    "terms": "README.md",
+    "obligations": "README, 플러그인 정보, 스킬에 MIT 명시. 독립 LICENSE 전문은 없어 로컬 원본 열람에 한정한다. 원문과 고지를 보존하고 재배포 전 별도 검토한다.",
+    "files": {
+      ".claude-plugin/plugin.json": "9c5d7ac9916a5e7278dfcdbf1321660eaf4709e87288ea716d8c20c41444228d",
+      "README.md": "936e932f587d494247acb700daf63ccec1e23f56d03ad36572c60c6ce77bbbb6",
+      "README.zh.md": "4aca1b1cb1685fa66ed17968da64a55dfc70bda41a660164fb015a0b547b615f"
+    }
+  }
+}

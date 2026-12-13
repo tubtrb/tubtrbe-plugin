@@ -16,6 +16,8 @@ LOCAL = {
     "dependency": "visual-communication", "state": "visual-communication",
 }
 ROLES = {
+    "game-feel": "gamedev-skills:game-feel",
+    "game-ui": "game-ui-ux:game-ui-ux",
     "draw": "draw-diagram:draw-diagram",
     "visual-review": "critiquing-visual-design:critiquing-visual-design",
     "diagnose": "pstack:principle-fix-root-causes",
@@ -58,16 +60,36 @@ def route(intent, paths, presentation="auto"):
     return plan
 
 
+INTENT_PROVIDER = "andrej-karpathy-skills"
+INTENT_SLUG = "karpathy-guidelines"
+
+
+def intent_check():
+    skills = Path(__file__).resolve().parents[2]
+    check = {"skill": INTENT_PROVIDER + ":" + INTENT_SLUG}
+    try:
+        registry = skills.parent / "provider" / (INTENT_PROVIDER + ".json")
+        version = json.loads(registry.read_text(encoding="utf-8"))["version"]
+        root = Path.home() / ".local/share/tubtrbe/providers" / INTENT_PROVIDER / version
+        select = runpy.run_path(str(skills / "plugin-chain/scripts/select_skill.py"))["select"]
+        check["instructions"] = select(INTENT_PROVIDER, INTENT_SLUG, root)
+        check["path"] = str(root / "skills" / INTENT_SLUG / "SKILL.md")
+    except (SystemExit, OSError, KeyError, ValueError) as error:
+        check["blocked"] = str(error)
+    return check
+
+
 def resolve(intent, paths, installed=None, presentation="auto"):
     plan = route(intent, paths, presentation)
+    plan["intent_check"] = intent_check()
     skills = Path(__file__).resolve().parents[2]
     if plan["presentation"] == "diagram" and plan["skill"] != "tubtrbe-plugin:visual-communication":
         plan["presentation_instructions"] = (skills / "visual-communication/SKILL.md").read_text(encoding="utf-8")
     if intent in ROLES:
         provider, slug = plan["skill"].split(":")
         try:
-            if installed is None and intent == "draw":
-                info = json.loads((skills.parent / "provider/draw-diagram.json").read_text(encoding="utf-8"))
+            if installed is None and intent in ("draw", "game-ui", "game-feel"):
+                info = json.loads((skills.parent / "provider" / (provider + ".json")).read_text(encoding="utf-8"))
                 installed = Path.home() / ".local/share/tubtrbe/providers" / provider / info["version"]
             if installed is None and intent == "visual-review":
                 installed = Path.home() / ".local/share/tubtrbe/providers" / provider / "1.0.0"
