@@ -97,3 +97,5 @@ python -B -m unittest discover -s test
 ## 공개 전 확인
 
 공통 절차와 가상 예시만 커밋한다. 프로젝트별 스킬, 원본, 실행 기록, 실제 대화 및 시험 수치는 해당 비공개 저장소에 둔다. 스테이징 후 `python test/public_scope.py`를 실행하고 `git diff --cached`로 문서와 예시를 직접 확인한다.
+
+새 복제본에서 기존 Git 훅 유무를 확인한 뒤 `git config --local core.hooksPath .githooks`로 설치한다. Python 3이 필요하다. 커밋 직전에는 스테이징된 전체 파일을 검사하고 푸시 전에는 정리 기준 커밋 이후의 중간 커밋과 메시지도 확인한다. 거절된 번호는 해당 트리의 Git 파일 순서다. 문장을 일반화하고 이력에 남은 자료도 정리한 뒤 다시 시도한다. GitHub 검사는 전송 후 실행되므로 공개 전 로컬 검사를 유지한다.
