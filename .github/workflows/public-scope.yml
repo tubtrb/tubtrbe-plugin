@@ -1,0 +1,14 @@
+name: Public scope
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  scope:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 -I -B test/public_scope.py HEAD
+      - run: python3 -B -m unittest discover -s test -p test_public_scope.py
