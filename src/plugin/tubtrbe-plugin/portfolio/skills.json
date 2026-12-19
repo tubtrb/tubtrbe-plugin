@@ -355,7 +355,7 @@
         "manifest": "30e02268b9c7b3bf4cf7ab15c96ca5a516dc059364102541c43a732792e5a756",
         "license_fingerprint": "4901cbccac0d9ca8ef5f51b6e3cec8c52d48decc67667332c5e551f4e5e69a94",
         "baseline": "기존 지시문과 고정 보상 표시",
-        "observed": "주문 예상치와 결과 대조, 대상 갱신, 취소와 네 결말 확인",
+        "observed": "예상 결과와 실제 상태, 취소 동작 대조",
         "evidence": "portfolio/evidence/2026-12-13-game-ui.md",
         "checks": {
           "license": "MIT 원문 보존",
@@ -377,14 +377,14 @@
       {
         "state": "시험",
         "date": "2026-12-13",
-        "reason": "요리 동작 피드백",
+        "reason": "입력 반응 검토",
         "version": "38c4a0267b7fc7e454a53186992ba30d209f04ac",
         "sha256": "9ac4db61bcf93f9e81bde375c0f825bd7422c44c81a50fbfcad84b5c58b229f9",
         "manifest": "441baee6daa7c81e0f6d774836861627dc5d8056d88feb48c8a493851d41995e",
         "license_fingerprint": "0c75be95ab4c8e53b97c364271299eabb5128b549e750e099d76274f45a8c17a",
-        "baseline": "동일 리듬과 일반 클릭음",
-        "observed": "나무 타음, 성공음과 재료 반동을 분리하고 판정 결과를 유지",
-        "evidence": "portfolio/evidence/2026-12-13-chef.md",
+        "baseline": "기본 입력 반응",
+        "observed": "판정 결과를 유지하며 시청각 반응 분리",
+        "evidence": "portfolio/evidence/2026-12-13-feedback.md",
         "checks": {
           "license": "Apache-2.0 및 NOTICE 보존",
           "data": "로컬 전용",
@@ -410,8 +410,8 @@
         "sha256": "e2553e9b66299fbca399804d6c44dfa44b2384b979ca5bf8b933b4916bb3141b",
         "manifest": "9c5d7ac9916a5e7278dfcdbf1321660eaf4709e87288ea716d8c20c41444228d",
         "license_fingerprint": "dc5c3a4c45c625e85a9e0628f8fc7d072859439de58aedd56c62f4aace404599",
-        "baseline": "요청에 없던 악기 조건을 추가함",
-        "observed": "표현 가설을 분리하고 두 난이도 입력 배열 및 전환 시점 유지 확인",
+        "baseline": "요청에 없던 조건을 추가함",
+        "observed": "명시 조건과 가정을 분리하고 변경 범위 확인",
         "evidence": "portfolio/evidence/2026-12-13-intent.md",
         "checks": {
           "license": "MIT 명시 원본 로컬 열람만 허용",

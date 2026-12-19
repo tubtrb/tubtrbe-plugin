@@ -93,3 +93,7 @@ python -B -m unittest discover -s test
 [네 번째 심사](src/plugin/tubtrbe-plugin/portfolio/evidence/2026-12-12-screen.md) · [재현 방법](test/benchmark/ux/README.md)
 
 웹 화면의 시각 검토는 visual-review로 연결한다. 개인 설치 위치는 ~/.local/share/tubtrbe/providers/critiquing-visual-design/1.0.0 이다. [고정한 원본](https://github.com/Prasad-D-Ware/critiquing-visual-design/tree/cfe057f78d61ed1184e9cc92c8c94b87250ad892)의 .claude-plugin, skills, LICENSE를 사용한다. Windows 설치본의 바이트 해시와 다르면 재검토한다. 한국어 모의 고객은 조사 후보로 유지한다.
+
+## 공개 전 확인
+
+공통 절차와 가상 예시만 커밋한다. 프로젝트별 스킬, 원본, 실행 기록, 실제 대화 및 시험 수치는 해당 비공개 저장소에 둔다. 스테이징 후 `python test/public_scope.py`를 실행하고 `git diff --cached`로 문서와 예시를 직접 확인한다.

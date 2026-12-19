@@ -32,7 +32,7 @@ description: 매 세션 첫 요청과 후속 요청에서 한국어 표현과 �
 | 라이선스, 저작권, 배포 조건, 약관 변경 확인 | license → [라이선스 검토](../license-review/SKILL.md) |
 | 외부 스킬 편입 여부를 평가해 줘 | evaluate → [편입 심사](../portfolio-management/SKILL.md) |
 | 외부 기능 발굴, 대안 검색, 미지원 작업 | discover → [플러그인 탐색](../plugin-finder/SKILL.md) |
-| 게임 HUD, 조작, 메뉴, 선택 결과 미리보기와 배식·보상 피드백 | game-ui → 등록된 로컬 지침. 렌더링 결과의 시각적 검토에는 visual-review를 이어서 사용 |
+| 게임 HUD, 조작, 메뉴, 선택 결과 미리보기와 진행·보상 피드백 | game-ui → 등록된 로컬 지침. 렌더링 결과의 시각적 검토에는 visual-review를 이어서 사용 |
 | 실제 웹 화면의 시각적 위계, 대비, 정렬 또는 여백 검토 | visual-review → 로컬 외부 지침. --installed를 생략해 등록한 개인용 설치 경로 사용 |
 | 모의 사용자나 UX 평가 도구가 필요함 | user-evaluation → [플러그인 탐색](../plugin-finder/SKILL.md) |
 | 작업 범위와 원본 보호 | scope → [작업 범위](../work-scope/SKILL.md) |
